@@ -5,5 +5,5 @@ Bu depo, Bilgisayar Mühendisliği 1. sınıf 1. dönem dersleri kapsamında yen
 
 ## Notlar
 
-| 19.12.2026 | Konu | Not dosyası |
-|---|---|---|
+| Tarih | Konu | Not dosyası |
+|19.12.2026 |C Dilinde for ve while Döngüleri|[donguler/dongu-yapilari.md](donguler/dongu-yapilari.md)|
